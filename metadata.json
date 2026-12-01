@@ -1,0 +1,6 @@
+{
+  "name": "TARA — Disaster Operations Room",
+  "description": "Live disaster operations room that traces suspected road blockages from aerial imagery to downstream facility risks and explainable response options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
